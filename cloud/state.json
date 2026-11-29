@@ -359,31 +359,11 @@
   "remain": 2,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/5752252"
  },
- "j:7526501:2026-12-05": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-05",
-  "cat": "bbq",
-  "name": "감성바베큐 오전(4인)",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526501"
- },
  "j:7526501:2026-12-06": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
   "home": "https://m.booking.naver.com/booking/5/bizes/387475",
   "date": "2026-12-06",
-  "cat": "bbq",
-  "name": "감성바베큐 오전(4인)",
-  "remain": 2,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526501"
- },
- "j:7526501:2026-12-12": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-12",
   "cat": "bbq",
   "name": "감성바베큐 오전(4인)",
   "remain": 1,
@@ -396,7 +376,7 @@
   "date": "2026-12-19",
   "cat": "bbq",
   "name": "감성바베큐 오전(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526501"
  },
  "j:7526501:2026-12-20": {
@@ -406,7 +386,7 @@
   "date": "2026-12-20",
   "cat": "bbq",
   "name": "감성바베큐 오전(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526501"
  },
  "j:7526501:2026-12-25": {
@@ -414,16 +394,6 @@
   "place": "중랑가족캠핑장",
   "home": "https://m.booking.naver.com/booking/5/bizes/387475",
   "date": "2026-12-25",
-  "cat": "bbq",
-  "name": "감성바베큐 오전(4인)",
-  "remain": 2,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526501"
- },
- "j:7526501:2026-12-26": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-26",
   "cat": "bbq",
   "name": "감성바베큐 오전(4인)",
   "remain": 1,
@@ -436,7 +406,7 @@
   "date": "2026-12-27",
   "cat": "bbq",
   "name": "감성바베큐 오전(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526501"
  },
  "j:7526537:2026-11-29": {
@@ -449,16 +419,6 @@
   "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
- "j:7526537:2026-12-05": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-05",
-  "cat": "bbq",
-  "name": "감성바베큐 오후(4인)",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
- },
  "j:7526537:2026-12-06": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
@@ -466,7 +426,7 @@
   "date": "2026-12-06",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:7526537:2026-12-12": {
@@ -476,7 +436,7 @@
   "date": "2026-12-12",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:7526537:2026-12-13": {
@@ -486,7 +446,7 @@
   "date": "2026-12-13",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:7526537:2026-12-19": {
@@ -496,7 +456,7 @@
   "date": "2026-12-19",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:7526537:2026-12-20": {
@@ -506,7 +466,7 @@
   "date": "2026-12-20",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:7526537:2026-12-26": {
@@ -516,7 +476,7 @@
   "date": "2026-12-26",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:7526537:2026-12-27": {
@@ -526,7 +486,7 @@
   "date": "2026-12-27",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
  },
  "j:6713469:2026-11-29": {
