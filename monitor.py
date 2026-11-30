@@ -89,6 +89,15 @@ def _notify_cfg() -> dict:
         return {}
 
 
+def is_paused(cfg: dict | None = None) -> bool:
+    """paused=true 이면 멈춤. 단 resume_on(YYYY-MM-DD) 날짜가 되면 자동으로 다시 켬."""
+    cfg = _notify_cfg() if cfg is None else cfg
+    if not cfg.get("paused"):
+        return False
+    resume = cfg.get("resume_on")
+    return not (resume and datetime.now().date().isoformat() >= resume)
+
+
 def notify_sources() -> set:
     return set(_notify_cfg().get("notify", collect.PREFIX))  # 설정 없으면 전부 알림
 
@@ -142,7 +151,7 @@ def run(dry: bool = False) -> list[tuple[str, str]]:
         result, datetime.now(), len(msgs), now, cfg.get("token_expires"),
         os.environ.get("PAGES_URL") or "https://github.com")
     errs = []
-    paused = bool(cfg.get("paused"))  # notify.json "paused": true → 텔레그램 전부 멈춤 (확인·화면은 계속)
+    paused = is_paused(cfg)  # notify.json paused/resume_on → 텔레그램 멈춤 (확인·화면은 계속)
     for text, link in msgs + sys_msgs:
         if dry or paused or not telegram.configured():
             print("---- (미발송)\n" + text + "\n→ " + link)
