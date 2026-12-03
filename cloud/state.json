@@ -479,16 +479,6 @@
   "remain": 2,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/5752252"
  },
- "j:5752252:2026-12-12": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-12",
-  "cat": "bbq",
-  "name": "바베큐(커플/가족-4인)",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/5752252"
- },
  "j:5752252:2026-12-13": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
@@ -604,16 +594,6 @@
   "place": "중랑가족캠핑장",
   "home": "https://m.booking.naver.com/booking/5/bizes/387475",
   "date": "2026-12-06",
-  "cat": "bbq",
-  "name": "감성바베큐 오후(4인)",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7526537"
- },
- "j:7526537:2026-12-12": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-12",
   "cat": "bbq",
   "name": "감성바베큐 오후(4인)",
   "remain": 1,
@@ -1066,7 +1046,7 @@
   "date": "2026-12-05",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 5,
+  "remain": 6,
   "url": "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec"
  },
  "n:S261031152338330657": {
