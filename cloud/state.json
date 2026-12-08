@@ -56,7 +56,7 @@
   "date": "2026-12-12",
   "cat": "bbq",
   "name": "일반바베큐 오후(4인)",
-  "remain": 2,
+  "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6630868"
  },
  "j:6630868:2026-12-13": {
@@ -218,16 +218,6 @@
   "name": "일반바베큐 오후(8인)",
   "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6630877"
- },
- "j:7462635:2026-12-13": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-13",
-  "cat": "bbq",
-  "name": "일반바베큐 오전(12인)",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/7462635"
  },
  "j:7462635:2026-12-20": {
   "src": "jungnang",
@@ -788,16 +778,6 @@
   "name": "바베큐(단체-8인)",
   "remain": 6,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/5811789"
- },
- "j:6210470:2026-12-12": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2026-12-12",
-  "cat": "camp",
-  "name": "8-3 오토캠핑사이트/파쇄석",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210470"
  },
  "u:all:2026-12-26": {
   "src": "uidong",
