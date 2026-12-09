@@ -1199,6 +1199,46 @@
   "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210445"
  },
+ "j:6210451:2027-01-01": {
+  "src": "jungnang",
+  "place": "중랑가족캠핑장",
+  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
+  "date": "2027-01-01",
+  "cat": "camp",
+  "name": "7-5 오토캠핑사이트/바닥",
+  "remain": 1,
+  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210451"
+ },
+ "j:6210451:2027-01-02": {
+  "src": "jungnang",
+  "place": "중랑가족캠핑장",
+  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
+  "date": "2027-01-02",
+  "cat": "camp",
+  "name": "7-5 오토캠핑사이트/바닥",
+  "remain": 1,
+  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210451"
+ },
+ "j:6210455:2027-01-01": {
+  "src": "jungnang",
+  "place": "중랑가족캠핑장",
+  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
+  "date": "2027-01-01",
+  "cat": "camp",
+  "name": "7-6 오토캠핑사이트/바닥",
+  "remain": 1,
+  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210455"
+ },
+ "j:6210455:2027-01-02": {
+  "src": "jungnang",
+  "place": "중랑가족캠핑장",
+  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
+  "date": "2027-01-02",
+  "cat": "camp",
+  "name": "7-6 오토캠핑사이트/바닥",
+  "remain": 1,
+  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210455"
+ },
  "j:6210470:2026-12-19": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
