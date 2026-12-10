@@ -1169,26 +1169,6 @@
   "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210382"
  },
- "j:6210399:2027-01-01": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2027-01-01",
-  "cat": "camp",
-  "name": "5-5 오토캠핑사이트/데크",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210399"
- },
- "j:6210399:2027-01-02": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2027-01-02",
-  "cat": "camp",
-  "name": "5-5 오토캠핑사이트/데크",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210399"
- },
  "j:6210399:2027-01-09": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
@@ -1296,7 +1276,7 @@
   "date": "2026-12-12",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 3,
+  "remain": 4,
   "url": "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec"
  },
  "a:all:2027-01-01": {
