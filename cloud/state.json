@@ -1319,6 +1319,16 @@
   "remain": 3,
   "url": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f"
  },
+ "u:all:2026-12-26": {
+  "src": "uidong",
+  "place": "우이동가족캠핑장",
+  "home": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f",
+  "date": "2026-12-26",
+  "cat": "camp",
+  "name": "캠핑 사이트(전체)",
+  "remain": 1,
+  "url": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f"
+ },
  "u:all:2027-01-01": {
   "src": "uidong",
   "place": "우이동가족캠핑장",
@@ -1336,7 +1346,7 @@
   "date": "2027-01-02",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 15,
+  "remain": 16,
   "url": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f"
  },
  "u:all:2027-01-09": {
@@ -1346,7 +1356,7 @@
   "date": "2027-01-09",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 16,
+  "remain": 17,
   "url": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f"
  },
  "u:all:2027-01-16": {
@@ -1356,7 +1366,7 @@
   "date": "2027-01-16",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 13,
+  "remain": 14,
   "url": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f"
  },
  "u:all:2027-01-23": {
@@ -1376,7 +1386,7 @@
   "date": "2027-01-30",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 17,
+  "remain": 18,
   "url": "https://camp.xticket.kr/web/main?shopEncode=13896b8dd3600159017b0e96c5bd5be7df3236beaa12b8fdb7aa462bab916b2f"
  },
  "a:all:2026-12-12": {
