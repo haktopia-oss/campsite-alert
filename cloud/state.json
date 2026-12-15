@@ -1229,12 +1229,40 @@
   "remain": 11,
   "url": "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec"
  },
- "n:S261129161736273478": {
+ "n:S261129162914161988": {
   "src": "nanji",
   "month": 1,
-  "cat": "glamp",
-  "name": "글램핑존 (4인용)",
-  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129161736273478"
+  "cat": "camp",
+  "name": "일반캠핑존 A형(2인용, 자갈형)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129162914161988"
+ },
+ "n:S261129163344904394": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "camp",
+  "name": "일반캠핑존 B형(4인용, 자갈형)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129163344904394"
+ },
+ "n:S261129165431301180": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "camp",
+  "name": "일반캠핑존 C형(4인용, 데크형)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129165431301180"
+ },
+ "n:S261129165756652689": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "camp",
+  "name": "일반캠핑존 D형(4인용, 자갈형)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129165756652689"
+ },
+ "n:S261129170312653782": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "camp",
+  "name": "프리캠핑존 (4인용, 잔디형)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129170312653782"
  },
  "n:S261031152338330657": {
   "src": "nanji",
@@ -1396,6 +1424,11 @@
   "n:S261031161256514994",
   "n:S261031161638797112",
   "n:S261031162034932324",
-  "n:S261129161736273478"
+  "n:S261129161736273478",
+  "n:S261129162914161988",
+  "n:S261129163344904394",
+  "n:S261129165431301180",
+  "n:S261129165756652689",
+  "n:S261129170312653782"
  ]
 }
