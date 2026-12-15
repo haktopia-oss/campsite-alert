@@ -1229,6 +1229,13 @@
   "remain": 11,
   "url": "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec"
  },
+ "n:S261129161736273478": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "glamp",
+  "name": "글램핑존 (4인용)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129161736273478"
+ },
  "n:S261031152338330657": {
   "src": "nanji",
   "month": 12,
@@ -1388,6 +1395,7 @@
   "n:S261031160930924623",
   "n:S261031161256514994",
   "n:S261031161638797112",
-  "n:S261031162034932324"
+  "n:S261031162034932324",
+  "n:S261129161736273478"
  ]
 }
