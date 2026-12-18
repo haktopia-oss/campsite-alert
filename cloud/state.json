@@ -1399,16 +1399,6 @@
   "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210394"
  },
- "j:6210399:2027-01-16": {
-  "src": "jungnang",
-  "place": "중랑가족캠핑장",
-  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
-  "date": "2027-01-16",
-  "cat": "camp",
-  "name": "5-5 오토캠핑사이트/데크",
-  "remain": 1,
-  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210399"
- },
  "j:6210423:2027-01-01": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
@@ -1643,6 +1633,13 @@
   "cat": "camp",
   "name": "프리캠핑존 (4인용, 잔디형)",
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129170312653782"
+ },
+ "n:S261129161736273478": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "glamp",
+  "name": "글램핑존 (4인용)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129161736273478"
  },
  "n:S261129173233761262": {
   "src": "nanji",
