@@ -1664,6 +1664,13 @@
   "name": "프리캠핑존 (4인용, 잔디형)",
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129170312653782"
  },
+ "n:S261129161736273478": {
+  "src": "nanji",
+  "month": 1,
+  "cat": "glamp",
+  "name": "글램핑존 (4인용)",
+  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261129161736273478"
+ },
  "n:S261129173233761262": {
   "src": "nanji",
   "month": 1,
