@@ -1,3 +1,1 @@
-{
- "jungnang": "ConnectTimeout: HTTPSConnectionPool(host='api.booking.naver.com', port=443): Max retries exceeded with url: /v3.0/businesses/387475/biz-items?lang=ko (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.booking.naver.com', port=443) at 0x7ff18fff45f0>, 'Connection to api.booking.naver.com timed out. (connect timeout=15)'))"
-}
+{}
