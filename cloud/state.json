@@ -1086,7 +1086,7 @@
   "date": "2027-01-09",
   "cat": "glamp",
   "name": "글램핑(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6861189"
  },
  "j:6861189:2027-01-16": {
@@ -1096,7 +1096,7 @@
   "date": "2027-01-16",
   "cat": "glamp",
   "name": "글램핑(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6861189"
  },
  "j:6861189:2027-01-23": {
@@ -1106,7 +1106,7 @@
   "date": "2027-01-23",
   "cat": "glamp",
   "name": "글램핑(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6861189"
  },
  "j:5811789:2026-12-25": {
@@ -1538,6 +1538,16 @@
   "name": "[비전기] 5-2 오토캠핑사이트/데크",
   "remain": 1,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210378"
+ },
+ "j:6210382:2027-01-02": {
+  "src": "jungnang",
+  "place": "중랑가족캠핑장",
+  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
+  "date": "2027-01-02",
+  "cat": "camp",
+  "name": "5-3 오토캠핑사이트/데크",
+  "remain": 1,
+  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6210382"
  },
  "j:6210434:2026-12-25": {
   "src": "jungnang",
