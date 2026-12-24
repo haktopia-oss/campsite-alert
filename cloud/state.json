@@ -1,4 +1,14 @@
 {
+ "j:6630603:2026-12-25": {
+  "src": "jungnang",
+  "place": "중랑가족캠핑장",
+  "home": "https://m.booking.naver.com/booking/5/bizes/387475",
+  "date": "2026-12-25",
+  "cat": "bbq",
+  "name": "일반바베큐 오전(4인)",
+  "remain": 1,
+  "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6630603"
+ },
  "j:6630603:2026-12-26": {
   "src": "jungnang",
   "place": "중랑가족캠핑장",
@@ -996,7 +1006,7 @@
   "date": "2027-01-09",
   "cat": "bbq",
   "name": "럭셔리바베큐(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6713469"
  },
  "j:6713469:2027-01-10": {
@@ -1006,7 +1016,7 @@
   "date": "2027-01-10",
   "cat": "bbq",
   "name": "럭셔리바베큐(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6713469"
  },
  "j:6713469:2027-01-16": {
@@ -1016,7 +1026,7 @@
   "date": "2027-01-16",
   "cat": "bbq",
   "name": "럭셔리바베큐(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6713469"
  },
  "j:6713469:2027-01-17": {
@@ -1026,7 +1036,7 @@
   "date": "2027-01-17",
   "cat": "bbq",
   "name": "럭셔리바베큐(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6713469"
  },
  "j:6713469:2027-01-23": {
@@ -1036,7 +1046,7 @@
   "date": "2027-01-23",
   "cat": "bbq",
   "name": "럭셔리바베큐(4인/주말(금-일) 및 공휴일)",
-  "remain": 4,
+  "remain": 3,
   "url": "https://m.booking.naver.com/booking/5/bizes/387475/items/6713469"
  },
  "j:6861189:2026-12-26": {
@@ -1696,7 +1706,7 @@
   "date": "2026-12-25",
   "cat": "camp",
   "name": "캠핑 사이트(전체)",
-  "remain": 1,
+  "remain": 2,
   "url": "https://camp.xticket.kr/web/main?shopEncode=a12d6508ae5ea0562923cb1f2762761f3413ab4c988a6c8aa92ea7873e263bec"
  },
  "a:all:2026-12-26": {
