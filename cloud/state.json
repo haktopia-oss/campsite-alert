@@ -1905,13 +1905,6 @@
   "name": "프리캠핑존 (4인용, 잔디형)",
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031154711965548"
  },
- "n:S261031160200683188": {
-  "src": "nanji",
-  "month": 12,
-  "cat": "bbq",
-  "name": "바비큐존(12인용, 1차:11시~16시)",
-  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031160200683188"
- },
  "n:S261031161256514994": {
   "src": "nanji",
   "month": 12,
@@ -1919,26 +1912,12 @@
   "name": "바비큐존(12인용, 2차:17시~22시)",
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031161256514994"
  },
- "n:S261031155244378278": {
-  "src": "nanji",
-  "month": 12,
-  "cat": "bbq",
-  "name": "바비큐존(4인용, 1차:11시~16시)",
-  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031155244378278"
- },
  "n:S261031160555407636": {
   "src": "nanji",
   "month": 12,
   "cat": "bbq",
   "name": "바비큐존(4인용, 2차:17시~22시)",
   "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031160555407636"
- },
- "n:S261031155741852591": {
-  "src": "nanji",
-  "month": 12,
-  "cat": "bbq",
-  "name": "바비큐존(8인용, 1차:11시~16시)",
-  "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261031155741852591"
  },
  "n:S261031160930924623": {
   "src": "nanji",
